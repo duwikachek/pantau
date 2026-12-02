@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#10131a;color:#e0e2ec;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error-container": "#93000a", "inverse-on-surface": "#2d3038", "surface-container-lowest": "#0b0e15", "inverse-primary": "#bf0032", "surface-container": "#1d2027", "surface-bright": "#363941", "on-tertiary-fixed": "#271900", "tertiary": "#ffba20", "secondary": "#70ffba", "primary-container": "#ff5263", "on-tertiary": "#412d00", "on-background": "#e0e2ec", "on-primary-fixed-variant": "#920024", "on-primary": "#680017", "tertiary-fixed-dim": "#ffba20", "secondary-fixed": "#4dffb2", "surface-container-high": "#272a31", "surface-tint": "#ffb3b4", "surface-container-low": "#191c23", "outline": "#ac8888", "on-secondary": "#003822", "tertiary-container": "#bc8700", "primary-fixed": "#ffdad9", "primary-fixed-dim": "#ffb3b4", "surface-variant": "#32353c", "on-surface-variant": "#e5bdbd", "inverse-surface": "#e0e2ec", "on-error-container": "#ffdad6", "on-tertiary-fixed-variant": "#5e4200", "outline-variant": "#5c3f40", "surface": "#10131a", "on-surface": "#e0e2ec", "on-primary-fixed": "#40000a", "secondary-fixed-dim": "#00e297", "error": "#ffb4ab", "primary": "#ffb3b4", "on-secondary-fixed-variant": "#005234", "on-secondary-fixed": "#002112", "on-secondary-container": "#00613e", "surface-container-highest": "#32353c", "surface-dim": "#10131a", "on-tertiary-container": "#392600", "tertiary-fixed": "#ffdea8", "secondary-container": "#01e599", "background": "#10131a", "on-primary-container": "#5b0013", "on-error": "#690005" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "1rem", "space-lg": "1.5rem", "space-xl": "2rem", "margin": "1rem", "space-xs": "0.25rem", "space-md": "1rem", "space-sm": "0.5rem" }, "fontFamily": { "body-md": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "body-sm": ["Inter"], "label-sm": ["Plus Jakarta Sans"], "mono-metric": ["JetBrains Mono"], "headline-md": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"] }, "fontSize": { "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "mono-metric": ["13px", { "lineHeight": "16px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_4px_20px_rgba(0,0,0,0.4)] pt-safe"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="FamSafe Shield Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCc14iUggYScHEiEiaNmN6-uiUXMp0NZLb_8c2i1MhSxji-vecKgVmpsw11HE2BBsAPNG0QkjSXz_5FdMi5XEX6mEPoc6X2WZNpD1ExnZPMr8b-mAkFHGK0gNNIXkt4Y9lTFlfwc2ouQnNZW7Lc61LHihw3Uprw0ua5wL2amWUvClyviKMlQXMhoIiZpFpY1x_rTgLY1K0Rgeqw8dUe0UFF-HuXNABtCKtBgT7eHj2j"/><div class="flex flex-col min-w-0"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight">FamSafe</span><span class="px-1.5 py-0.5 rounded-full bg-secondary/15 text-secondary font-label-sm text-[10px] tracking-wider uppercase font-bold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>Aman</span></div><button class="flex items-center gap-1 text-left group min-w-0 focus:outline-none" type="button"><span class="font-label-md text-label-md text-on-surface truncate group-hover:text-primary transition-colors">Dimas - 11 thn</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-on-surface transition-colors">arrow_drop_down</span></button></div></div><div class="flex items-center gap-space-sm flex-shrink-0"><div class="flex flex-col items-end"><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant leading-none">Peringatan Ai</span><span class="font-mono-metric text-[11px] text-secondary">Live 4G</span></div><a class="relative p-0.5 rounded-full focus:outline-none" data-path="pengaturan-wali" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT_k6y8lukQV-iBfnxz68S8wB1tIF9OxhIJ-fkiEopU0pcNoAtXKtEkP2GAM0ry676PqlEBsksfBCqGR_d_6iVz5jx0NEuAIbmMBbwaVN7EK3nJDzCP3hRPLrTf1qsYQ1wqBS1sjbrAc_zDq6uS3_IaqqDXRBlFgluQv6aq6YJguSEUfWVtGIZHqpsT8LmLkT6AxH3efD9pldkt6UYwyKAnE3svukhttpGsBY14pWv"/></a></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-24 bg-surface"><div class="flex flex-col w-full px-margin space-y-space-lg pb-10">
+<!-- Header Card: On-Device AI Guardian Status -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-md shadow-xl">
+<div class="absolute -right-8 -top-8 w-36 h-36 bg-primary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">On-Device AI Aktif</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface-variant font-mono-metric text-[11px]">
+<span class="material-symbols-outlined text-[14px] text-secondary">memory</span>
+<span>v4.2 Local ML</span>
+</div>
+</div>
+<div class="flex items-start justify-between gap-space-sm pt-1">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-tight">2 Insiden Perlu Perhatian</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Analisis perilaku digital terkini untuk Dimas hari ini.</p>
+</div>
+<div class="flex items-center justify-center w-10 h-10 rounded-xl bg-primary-container/20 text-primary-container shrink-0 shadow-[0_0_16px_rgba(255,82,99,0.3)]">
+<span class="material-symbols-outlined text-[24px]">shield_with_heart</span>
+</div>
+</div>
+<!-- Quick Metrics Bar -->
+<div class="grid grid-cols-2 gap-space-xs pt-space-xs">
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-primary-container text-[18px]">gavel</span>
+<div class="flex flex-col">
+<span class="font-mono-metric text-on-surface text-[12px] font-bold">1 Kasus Kritis</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Kata Kasar &amp; Isolasi</span>
+</div>
+</div>
+<div class="flex items-center gap-2 p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-tertiary text-[18px]">person_alert</span>
+<div class="flex flex-col">
+<span class="font-mono-metric text-on-surface text-[12px] font-bold">1 Anomali Kontak</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">DM di Luar Jadwal</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter Pills -->
+<section class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+<button class="filter-btn active flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-container text-white font-label-md text-label-md transition-all shrink-0 shadow-[0_0_12px_rgba(255,82,99,0.35)]" data-filter="all" type="button">
+<span>Semua</span>
+<span class="px-1.5 py-0.2 rounded-full bg-white/20 text-white font-mono-metric text-[10px]">2</span>
+</button>
+<button class="filter-btn flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all shrink-0" data-filter="high" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span>Risiko Tinggi</span>
+<span class="font-mono-metric text-[10px]">1</span>
+</button>
+<button class="filter-btn flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all shrink-0" data-filter="warning" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+<span>Peringatan</span>
+<span class="font-mono-metric text-[10px]">1</span>
+</button>
+<button class="filter-btn flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all shrink-0" data-filter="resolved" type="button">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+<span>Terselesaikan</span>
+</button>
+</section>
+<!-- Alert List -->
+<div class="flex flex-col space-y-space-md">
+<!-- ALERT 1: HIGH RISK (Cyberbullying) -->
+<article class="alert-card relative rounded-xl bg-surface-container-high overflow-hidden shadow-xl" data-category="high">
+<div class="h-1 w-full bg-primary-container shadow-[0_0_8px_rgba(255,82,99,0.8)]"></div>
+<div class="p-space-md flex flex-col space-y-space-md">
+<!-- Card Top Bar -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-primary-container/20 text-primary-container font-label-sm text-[10px] font-bold uppercase tracking-wider flex items-center gap-1 shadow-[0_0_10px_rgba(255,82,99,0.25)]">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+              Risiko Tinggi
+            </span>
+<span class="font-mono-metric text-[11px] text-on-surface-variant">13:15 WIB</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-[10px]">
+<span class="material-symbols-outlined text-[14px] text-secondary">forum</span>
+<span>Grup WA Kelas 6B</span>
+</div>
+</div>
+<!-- Incident Classification -->
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight">
+            Potensi Perundungan &amp; Kata Kasar (Cyberbullying)
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Algoritma lokal mendeteksi eskalasi tekanan psikologis berulang dalam thread percakapan kelompok sebaya.
+          </p>
+</div>
+<!-- Safe Age-Adapted Snippet Card (PRD FR-5.4) -->
+<div class="rounded-lg bg-surface-container p-space-sm flex flex-col space-y-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[16px] text-primary-container">enhanced_encryption</span>
+<span>Cuplikan Terlindung (PRD FR-5.4)</span>
+</div>
+<span class="text-[10px] font-mono-metric text-secondary">Aman &amp; Disaring</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic bg-surface-container-lowest/60 p-2.5 rounded">
+            “Deteksi bahasa kasar dan ancaman pengucilan berulang dari kontak tidak dikenal.”
+          </p>
+<button class="flex items-center justify-between w-full pt-1 text-primary hover:text-on-surface transition-colors font-label-md text-label-md group" id="toggleSnippetBtn" type="button">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span id="toggleText">Lihat Detail Cuplikan Sensor</span>
+</span>
+<span class="material-symbols-outlined text-[18px] transition-transform duration-200" id="toggleIcon">expand_more</span>
+</button>
+<!-- Collapsible Sensory Evidence -->
+<div class="hidden flex flex-col space-y-2 pt-2" id="snippetDetail">
+<div class="p-2.5 rounded bg-surface-container-lowest text-on-surface-variant font-mono-metric text-[12px] space-y-1">
+<div class="text-[10px] uppercase text-outline tracking-wider font-bold">Ringkasan Analisis Semantik AI:</div>
+<p class="text-on-surface text-body-sm not-italic">Kata pemicu: 3x kata merendahkan, 2x ajakan mengeluarkan Dimas dari kelompok belajar.</p>
+<div class="text-[11px] text-tertiary flex items-center gap-1 pt-1">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                Kerahasiaan pesan asli tetap tersimpan aman di HP Dimas.
+              </div>
+</div>
+</div>
+</div>
+<!-- Parental Conversation Coaching Card -->
+<div class="rounded-xl bg-gradient-to-br from-tertiary-container/20 to-surface-container p-space-sm flex flex-col space-y-2">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">psychology_alt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-tertiary-fixed font-bold">Saran Dialog Empati</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+                Bagaimana cara mendiskusikan pesan ini dengan Dimas tanpa membuatnya takut atau merasa dimata-matai?
+              </p>
+</div>
+</div>
+<!-- Dialog Guide Button & Modal Trigger -->
+<button class="flex items-center justify-center gap-1.5 w-full py-2 px-3 rounded-lg bg-surface-container-highest text-tertiary-fixed font-label-md text-label-md hover:bg-surface-bright transition-all shadow-sm" id="openDialogGuideBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+<span>Buka Panduan Dialog (3 Langkah)</span>
+</button>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row gap-2 pt-1">
+<a class="flex items-center justify-center gap-2 flex-1 py-2.5 px-3 rounded-xl bg-surface-container text-on-surface hover:text-white font-label-md text-label-md transition-colors" href="tel:+6281234567890">
+<span class="material-symbols-outlined text-[18px] text-secondary">call</span>
+<span>Hubungi Wali Kelas</span>
+</a>
+<button class="resolve-btn flex items-center justify-center gap-2 flex-1 py-2.5 px-3 rounded-xl bg-primary-container text-white font-label-md text-label-md hover:opacity-90 transition-opacity shadow-[0_0_16px_rgba(255,82,99,0.3)]" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Tandai Selesai</span>
+</button>
+</div>
+</div>
+</article>
+<!-- ALERT 2: MEDIUM WARNING (Unknown Contact via IG DM) -->
+<article class="alert-card relative rounded-xl bg-surface-container-high overflow-hidden shadow-xl" data-category="warning">
+<div class="h-1 w-full bg-tertiary shadow-[0_0_8px_rgba(255,186,32,0.6)]"></div>
+<div class="p-space-md flex flex-col space-y-space-md">
+<!-- Top Bar -->
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-tertiary/15 text-tertiary font-label-sm text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+              Peringatan Sedang
+            </span>
+<span class="font-mono-metric text-[11px] text-on-surface-variant">Kemarin, 20:10 WIB</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-[10px]">
+<span class="material-symbols-outlined text-[14px] text-primary">chat_bubble</span>
+<span>Instagram Direct</span>
+</div>
+</div>
+<!-- Info -->
+<div class="flex flex-col space-y-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight">
+            Interaksi Akun Anonim di Luar Jam Normal
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pesan masuk dari akun tanpa mutual friend (@user_unknown99) mengajak berpindah ke aplikasi pengirim pesan instan lain.
+          </p>
+</div>
+<!-- Contact Telemetry Card -->
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-full bg-surface-container-lowest flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">no_accounts</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface truncate">@mystery_stranger_8</span>
+<span class="font-label-sm text-[10px] text-tertiary">Akun Baru Dibuat (5 hari)</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest font-mono-metric text-[10px] text-on-surface-variant shrink-0">Skor Risiko: 68%</span>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-2 pt-1">
+<button class="ignore-btn flex-1 py-2.5 px-3 rounded-xl bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors text-center" type="button">
+            Abaikan
+          </button>
+<button class="check-contact-btn flex-1 py-2.5 px-3 rounded-xl bg-surface-bright text-on-surface hover:text-white font-label-md text-label-md transition-colors flex items-center justify-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-tertiary">search_check</span>
+<span>Periksa Kontak</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Empty State Container (Hidden by default, triggered when all resolved) -->
+<div class="hidden flex-col items-center justify-center py-10 px-margin text-center space-y-3 rounded-xl bg-surface-container-high" id="resolvedEmptyState">
+<div class="w-16 h-16 rounded-full bg-secondary/10 text-secondary flex items-center justify-center shadow-[0_0_20px_rgba(0,229,153,0.2)]">
+<span class="material-symbols-outlined text-[36px]">verified_user</span>
+</div>
+<div class="flex flex-col space-y-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Semua Peringatan Teratasi</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">
+          Ruang digital Dimas saat ini berada dalam status kondusif. Sistem pemantauan lokal tetap siaga 24/7.
+        </p>
+</div>
+<button class="mt-2 px-4 py-2 rounded-lg bg-surface-container text-primary font-label-md text-label-md" id="resetAlertsBtn" type="button">
+        Tampilkan Riwayat Ulang
+      </button>
+</div>
+</div>
+<!-- Privacy & Transparency Guarantee Card (PRD Trust Anchor) -->
+<section class="rounded-xl bg-surface-container-lowest p-space-md flex flex-col space-y-space-sm relative overflow-hidden shadow-lg">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined text-[20px]">lock_clock</span>
+<span class="font-label-md text-label-md uppercase tracking-wider font-bold">Privasi &amp; Kedaulatan Data Anak</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+      FamSafe melindungi privasi anak: Seluruh analisis AI dilakukan secara <span class="text-on-surface font-semibold">on-device (lokal)</span> di perangkat Dimas. Anda hanya menerima sinyal peringatan risiko perilaku, bukan sadapan pembicaraan atau isi obrolan pribadi secara mentah.
+    </p>
+<div class="pt-1 flex items-center justify-between text-on-surface-variant font-label-sm text-[11px]">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+        Enkripsi Zero-Knowledge
+      </span>
+<a class="text-primary hover:underline" href="#">Pelajari Arsitektur AI</a>
+</div>
+</section>
+<!-- Coach Dialog Sheet Modal (Contextual Guide) -->
+<div class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-end sm:items-center justify-center p-0 sm:p-4 transition-opacity" id="dialogModal">
+<div class="w-full max-w-md bg-surface-container-high rounded-t-2xl sm:rounded-2xl p-space-lg flex flex-col space-y-space-md shadow-2xl max-h-[751px] overflow-y-auto no-scrollbar">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">psychology</span>
+</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Panduan Diskusi Bijak</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1" id="closeDialogModalBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Tujuan dialog ini adalah memberi rasa aman pada Dimas, bukan menghakimi atau menyita ponselnya.
+      </p>
+<!-- 3 Steps -->
+<div class="flex flex-col space-y-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container space-y-1">
+<div class="flex items-center gap-2 text-tertiary font-label-md text-label-md font-bold">
+<span class="w-5 h-5 rounded-full bg-tertiary/20 flex items-center justify-center text-[11px] font-mono-metric">1</span>
+<span>Validasi Perasaan (Bukan Interogasi)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic pl-7">
+            “Ayah/Ibu perhatikan belakangan ini di grup kelas suasananya lagi agak ramai ya. Ada teman yang bicaranya kurang enak ke kamu?”
+          </p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container space-y-1">
+<div class="flex items-center gap-2 text-secondary font-label-md text-label-md font-bold">
+<span class="w-5 h-5 rounded-full bg-secondary/20 flex items-center justify-center text-[11px] font-mono-metric">2</span>
+<span>Tegaskan Bahwa Ini Bukan Kesalahannya</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic pl-7">
+            “Kalau ada yang ngomong kasar atau ngajak jauhin kamu, kamu sama sekali gak salah. Kamu selalu bisa cerita kapan pun.”
+          </p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container space-y-1">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-bold">
+<span class="w-5 h-5 rounded-full bg-primary/20 flex items-center justify-center text-[11px] font-mono-metric">3</span>
+<span>Rencanakan Langkah Bersama</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic pl-7">
+            “Gimana kalau Ayah bantu bicarakan baik-baik ke Bu Guru, tanpa nyebutin detail yang bikin kamu malu?”
+          </p>
+</div>
+</div>
+<div class="pt-2 flex flex-col gap-2">
+<button class="w-full py-3 rounded-xl bg-primary-container text-white font-label-md text-label-md shadow-lg" id="confirmDialogModalBtn" type="button">
+          Saya Mengerti, Mulai Diskusi
+        </button>
+</div>
+</div>
+</div>
+<!-- Notification Toast feedback -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-4 py-2.5 rounded-full bg-surface-bright text-on-surface shadow-2xl transition-all" id="toastNotification">
+<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span>
+<span class="font-label-md text-label-md" id="toastMessage">Status berhasil diperbarui</span>
+</div>
+</div>
+<script>
+  (function() {
+    // Snippet expansion
+    const toggleSnippetBtn = document.getElementById('toggleSnippetBtn');
+    const snippetDetail = document.getElementById('snippetDetail');
+    const toggleText = document.getElementById('toggleText');
+    const toggleIcon = document.getElementById('toggleIcon');
+
+    if (toggleSnippetBtn && snippetDetail) {
+      toggleSnippetBtn.addEventListener('click', function() {
+        const isHidden = snippetDetail.classList.contains('hidden');
+        if (isHidden) {
+          snippetDetail.classList.remove('hidden');
+          toggleText.textContent = 'Sembunyikan Detail Sensor';
+          toggleIcon.classList.add('rotate-180');
+        } else {
+          snippetDetail.classList.add('hidden');
+          toggleText.textContent = 'Lihat Detail Cuplikan Sensor';
+          toggleIcon.classList.remove('rotate-180');
+        }
+      });
+    }
+
+    // Modal Dialog Coaching
+    const openDialogGuideBtn = document.getElementById('openDialogGuideBtn');
+    const closeDialogModalBtn = document.getElementById('closeDialogModalBtn');
+    const confirmDialogModalBtn = document.getElementById('confirmDialogModalBtn');
+    const dialogModal = document.getElementById('dialogModal');
+
+    function openModal() {
+      if (dialogModal) {
+        dialogModal.classList.remove('hidden');
+        dialogModal.classList.add('flex');
+      }
+    }
+    function closeModal() {
+      if (dialogModal) {
+        dialogModal.classList.add('hidden');
+        dialogModal.classList.remove('flex');
+      }
+    }
+
+    if (openDialogGuideBtn) openDialogGuideBtn.addEventListener('click', openModal);
+    if (closeDialogModalBtn) closeDialogModalBtn.addEventListener('click', closeModal);
+    if (confirmDialogModalBtn) confirmDialogModalBtn.addEventListener('click', closeModal);
+
+    // Toast helper
+    const toast = document.getElementById('toastNotification');
+    const toastMessage = document.getElementById('toastMessage');
+    function showToast(msg) {
+      if (!toast || !toastMessage) return;
+      toastMessage.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    // Filter logic
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const alertCards = document.querySelectorAll('.alert-card');
+    const emptyState = document.getElementById('resolvedEmptyState');
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-primary-container', 'text-white', 'shadow-[0_0_12px_rgba(255,82,99,0.35)]');
+          b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary-container', 'text-white', 'shadow-[0_0_12px_rgba(255,82,99,0.35)]');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+
+        const filter = btn.getAttribute('data-filter');
+        let visibleCount = 0;
+
+        alertCards.forEach(card => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all') {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else if (filter === 'high' && category === 'high') {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else if (filter === 'warning' && category === 'warning') {
+            card.classList.remove('hidden');
+            visibleCount++;
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        if (filter === 'resolved' || visibleCount === 0) {
+          if (emptyState) emptyState.classList.remove('hidden');
+        } else {
+          if (emptyState) emptyState.classList.add('hidden');
+        }
+      });
+    });
+
+    // Resolve & Ignore Handlers
+    const resolveBtns = document.querySelectorAll('.resolve-btn');
+    resolveBtns.forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const card = e.target.closest('.alert-card');
+        if (card) {
+          card.style.opacity = '0.4';
+          card.style.pointerEvents = 'none';
+          setTimeout(() => {
+            card.classList.add('hidden');
+            showToast('Insiden berhasil ditandai selesai.');
+            checkAllResolved();
+          }, 350);
+        }
+      });
+    });
+
+    const ignoreBtns = document.querySelectorAll('.ignore-btn');
+    ignoreBtns.forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        const card = e.target.closest('.alert-card');
+        if (card) {
+          card.classList.add('hidden');
+          showToast('Peringatan diabaikan.');
+          checkAllResolved();
+        }
+      });
+    });
+
+    const checkContactBtns = document.querySelectorAll('.check-contact-btn');
+    checkContactBtns.forEach(btn => {
+      btn.addEventListener('click', function() {
+        showToast('Memindai metadata kontak @mystery_stranger_8...');
+      });
+    });
+
+    function checkAllResolved() {
+      const activeCards = Array.from(alertCards).filter(c => !c.classList.contains('hidden'));
+      if (activeCards.length === 0 && emptyState) {
+        emptyState.classList.remove('hidden');
+      }
+    }
+
+    const resetAlertsBtn = document.getElementById('resetAlertsBtn');
+    if (resetAlertsBtn) {
+      resetAlertsBtn.addEventListener('click', () => {
+        alertCards.forEach(c => {
+          c.classList.remove('hidden');
+          c.style.opacity = '1';
+          c.style.pointerEvents = 'auto';
+        });
+        if (emptyState) emptyState.classList.add('hidden');
+        showToast('Riwayat insiden dimuat kembali.');
+      });
+    }
+
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.5)]" data-active-classes="text-primary-container font-semibold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center w-16 h-12 gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="lokasi" href="#"><span class="material-symbols-outlined text-[24px]">farsight_digital</span><span class="font-label-sm text-[10px] tracking-tight text-center truncate">Lokasi</span></a><a class="flex flex-col items-center justify-center w-16 h-12 gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="screen-time" href="#"><span class="material-symbols-outlined text-[24px]">hourglass_top</span><span class="font-label-sm text-[10px] tracking-tight text-center truncate">Screen Time</span></a><a aria-current="page" class="relative flex flex-col items-center justify-center w-16 h-12 gap-0.5 transition-colors text-primary-container font-semibold" data-path="peringatan-ai" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">security_update_warning</span><span class="absolute -top-1 -right-2 min-w-[16px] h-4 px-1 rounded-full bg-primary-container text-white font-mono-metric text-[10px] font-bold flex items-center justify-center shadow-[0_0_10px_rgba(255,82,99,0.7)]">2</span></div><span class="font-label-sm text-[10px] tracking-tight text-center truncate">Peringatan AI</span></a><a class="flex flex-col items-center justify-center w-16 h-12 gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="perangkat" href="#"><span class="material-symbols-outlined text-[24px]">phonelink_ring</span><span class="font-label-sm text-[10px] tracking-tight text-center truncate">Perangkat</span></a></div></nav></body></html>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FamSafe</string>
+    <string name="title_activity_main">FamSafe</string>
+    <string name="package_name">id.famsafe.sentinel</string>
+    <string name="custom_url_scheme">id.famsafe.sentinel</string>
+</resources>

@@ -1,0 +1,11 @@
+{
+  "appId": "id.famsafe.sentinel",
+  "appName": "FamSafe",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#10131a",
+    "allowMixedContent": true
+  }
+}
+
